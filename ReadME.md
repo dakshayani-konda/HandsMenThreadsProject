@@ -2,42 +2,107 @@ HandsMen Threads Project Explaination demo video link :
 
 https://drive.google.com/file/d/17KO8yzlbb5xPai4_QGIG6_dSX3N8q4k4/view?usp=drive_link
 
-1. Project Workflow
+## About the Project
 
-flowchart TD
-    A([Start]) --> B[HandsMen Threads]
-    B --> C[Customer Management]
-    B --> D[Product Management]
-    B --> E[Order Management]
-    B --> F[Inventory Management]
-    C --> G[Salesforce Platform]
-    D --> G
-    E --> G
-    F --> G
-    G --> H[Reports and Tracking]
-    H --> I([End])
+**HandsMen Threads** is a Salesforce-based project designed to manage business operations for a fashion and clothing store. It focuses on organizing customer information, managing products, handling orders, and maintaining inventory.
 
-2. Order Management Workflow
+The project uses Salesforce platform features such as Objects, Flows, Apex, and SOQL to support data management and business process automation.
 
-flowchart TD
-    A([Start]) --> B[Create Customer Order]
-    B --> C[Check Product Details]
-    C --> D[Check Inventory]
-    D --> E{Stock Available?}
-    E -->|Yes| F[Process Order]
-    E -->|No| G[Notify Low Stock]
-    F --> H[Update Order Status]
-    G --> I([End])
-    H --> J[Send Order Confirmation]
-    J --> I
+Project Workflow
 
-3. Salesforce Automation Workflow
+             START
+               |
+               v
+        HandsMen Threads
+               |
+               v
+       Salesforce Platform
+               |
+      +--------+--------+
+      |        |        |
+      v        v        v
+  Customer  Product   Inventory
+ Management Management Management
+      |        |        |
+      +--------+--------+
+               |
+               v
+        Order Management
+               |
+               v
+       Data Processing
+               |
+               v
+       Reports & Tracking
+               |
+               v
+              END
+              
+Order Processing Flowchart
 
-flowchart TD
-    A([Start]) --> B[Record Created or Updated]
-    B --> C[Salesforce Flow Triggered]
-    C --> D[Check Conditions]
-    D --> E[Perform Automation]
-    E --> F[Update Records]
-    F --> G[Send Email Notification]
-    G --> H([End])
+        START
+          |
+          v
+   Customer Places Order
+          |
+          v
+    Select Products
+          |
+          v
+   Check Product Details
+          |
+          v
+    Check Availability
+          |
+          v
+     Process Order
+          |
+          v
+   Update Order Details
+          |
+          v
+  Send Order Notification
+          |
+          v
+         END
+
+Salesforce Automation Flowchart
+
+        START
+          |
+          v
+    Record is Created
+          |
+          v
+   Salesforce Flow Starts
+          |
+          v
+    Check Conditions
+          |
+          v
+    Perform Actions
+          |
+          v
+    Update Records
+          |
+          v
+   Send Notifications
+          |
+          v
+         END
+
+Key Features
+- Customer Management: Maintain customer information and records.
+- Product Management: Organize product details and categories.
+- Order Management: Manage customer orders and order details.
+- Inventory Management: Maintain product stock information.
+- Automation: Use Salesforce Flows and Apex to automate business processes.
+- Data Management: Manage and retrieve records using Salesforce Objects and SOQL.
+
+Technologies Used
+- Salesforce Platform
+- Apex
+- SOQL
+- Salesforce Flows
+- Lightning Web Components (LWC)
+- Salesforce Objects
