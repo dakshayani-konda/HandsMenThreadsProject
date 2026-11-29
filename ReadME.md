@@ -10,61 +10,66 @@ The project uses Salesforce platform features such as Objects, Flows, Apex, and 
 
 Project Workflow
 
-             START
-               |
-               v
-        HandsMen Threads
-               |
-               v
-       Salesforce Platform
-               |
-      +--------+--------+
-      |        |        |
-      v        v        v
-  Customer  Product   Inventory
- Management Management Management
-      |        |        |
-      +--------+--------+
-               |
-               v
-        Order Management
-               |
-               v
-       Data Processing
-               |
-               v
-       Reports & Tracking
-               |
-               v
-              END
+                  START
+                    |
+                    v
+            HANDSMEN THREADS
+                    |
+                    v
+           SALESFORCE PLATFORM
+                    |
+                    v
+          CUSTOMER MANAGEMENT
+                    |
+                    v
+           PRODUCT MANAGEMENT
+                    |
+                    v
+          INVENTORY MANAGEMENT
+                    |
+                    v
+            ORDER MANAGEMENT
+                    |
+                    v
+          SALESFORCE AUTOMATION
+                    |
+                    v
+            DATA MANAGEMENT
+                    |
+                    v
+           REPORTS & TRACKING
+                    |
+                    v
+                   END
               
 Order Processing Flowchart
 
-        START
-          |
-          v
-   Customer Places Order
-          |
-          v
+
+      START
+        |
+        v
+    Customer Places Order
+        |
+        v
     Select Products
-          |
-          v
-   Check Product Details
-          |
-          v
-    Check Availability
-          |
-          v
-     Process Order
-          |
-          v
-   Update Order Details
-          |
-          v
-  Send Order Notification
-          |
-          v
-         END
+        |
+        v
+    Check Product Details
+        |
+        v
+    Check Stock Availability
+        |
+        v
+    Process Order
+        |
+        v
+    Update Order Records
+        |
+        v
+    Send Notification
+        |
+        v
+       END
 
 Salesforce Automation Flowchart
 
@@ -74,7 +79,7 @@ Salesforce Automation Flowchart
     Record is Created
           |
           v
-   Salesforce Flow Starts
+    Salesforce Flow Starts
           |
           v
     Check Conditions
@@ -86,7 +91,7 @@ Salesforce Automation Flowchart
     Update Records
           |
           v
-   Send Notifications
+    Send Notifications
           |
           v
          END
